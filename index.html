@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Betido</title>
+<meta name="description" content="Betido — bet on yourself: habits, goals and TODO lists, plus a space game. No money involved.">
+<link rel="icon" href="img/icon-512.png">
+<style>
+  :root { --bg: #f4f5f7; --card: #ffffff; --text: #16181d; --muted: #5b6272; --accent: #4d7c0f; --line: #e2e5ea; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f1115; --card: #181b22; --text: #e8ebf1; --muted: #9aa3b5; --accent: #c8f542; --line: #262a33; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.55; }
+  main { max-width: 860px; margin: 0 auto; padding: 48px 16px 64px; }
+  header { display: flex; align-items: center; gap: 20px; }
+  header img { width: 96px; height: 96px; border-radius: 22px; }
+  h1 { margin: 0; font-size: 44px; letter-spacing: -1px; }
+  .tag { margin: 4px 0 0; font-size: 20px; color: var(--muted); }
+  section { margin-top: 36px; }
+  h2 { font-size: 20px; margin: 0 0 8px; }
+  ul { padding-left: 20px; margin: 8px 0; }
+  .shots { display: flex; gap: 16px; margin-top: 32px; flex-wrap: wrap; }
+  .shots img { width: calc(50% - 8px); min-width: 220px; flex: 1; border-radius: 18px; border: 1px solid var(--line); }
+  .note { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; margin-top: 28px; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="img/icon-512.png" alt="Betido app icon">
+    <div>
+      <h1>Betido</h1>
+      <p class="tag">Bet on yourself. Habits, goals and TODOs — plus a space game.</p>
+    </div>
+  </header>
+
+  <div class="note">A bet in Betido is a promise to yourself, not a wager. There is no money, no betting on events and no account.</div>
+
+  <section>
+    <h2>What it does</h2>
+    <ul>
+      <li><strong>Bets</strong> — daily, weekly, monthly or yearly habits, ticked off or counted, with a week calendar of how each day went.</li>
+      <li><strong>Until done</strong> — goals with a target and a deadline.</li>
+      <li><strong>TODO lists</strong> — tasks with sections and sizes; date a whole list or single tasks, and Today shows what's due.</li>
+      <li><strong>Space mode</strong> — an optional cockpit where reporting fires your guns and overdue tasks shoot back.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Private by design</h2>
+    <p>Everything stays on your phone. Betido has no internet access, no ads and no tracking. Read the <a href="privacy/">privacy policy</a>.</p>
+  </section>
+
+  <div class="shots">
+    <img src="img/today.jpg" alt="Today screen with daily habits and a week calendar">
+    <img src="img/space.jpg" alt="Space mode cockpit with targets and the report list">
+  </div>
+
+  <footer>
+    Betido for Android · <a href="privacy/">Privacy policy</a> · Contact: <a href="mailto:lyydinew@gmail.com">lyydinew@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>
